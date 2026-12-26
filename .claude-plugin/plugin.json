@@ -1,0 +1,8 @@
+{
+  "name": "stack-overruled",
+  "version": "0.1.0",
+  "description": "Ask a coding question the old Stack Overflow way: it searches your repo, closes your question as a duplicate of your own code, then answers it anyway.",
+  "author": { "name": "Hassan Hammoud" },
+  "license": "MIT",
+  "keywords": ["stack-overflow", "code-review", "humor", "duplicate-code", "skill"]
+}
